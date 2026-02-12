@@ -1,0 +1,870 @@
+{
+  "test_name": "School Bus",
+  "total_questions": 96,
+  "questions": [
+    {
+      "number": 1,
+      "question": "If the gate comes down as you are starting across a railroad-highway crossing, you should:",
+      "answer_a": "Drive through the gate.",
+      "answer_b": "Stop immediately and call your dispatcher.",
+      "answer_c": "Back up until you are off the trucks.",
+      "correct_answer_num": "1",
+      "correct_answer_letter": "A"
+    },
+    {
+      "number": 2,
+      "question": "Each State Board of Education is charged with the primary responsibility of rules and regulations regarding students transportation.",
+      "answer_a": "True",
+      "answer_b": "False",
+      "answer_c": "",
+      "correct_answer_num": "1",
+      "correct_answer_letter": "A"
+    },
+    {
+      "number": 3,
+      "question": "Make sure that emergency bus doors, roof hatches or push out windows used for emergency evacuation are not damaged and operate smoothly and close securely.",
+      "answer_a": "True",
+      "answer_b": "False",
+      "answer_c": "",
+      "correct_answer_num": "1",
+      "correct_answer_letter": "A"
+    },
+    {
+      "number": 4,
+      "question": "A school bus driver must also check the alternately flashing amber light indicator, if equipped, the alternately flashing red light indicator and the strobe light indicator, if equipped:",
+      "answer_a": "True.",
+      "answer_b": "False.",
+      "answer_c": "",
+      "correct_answer_num": "1",
+      "correct_answer_letter": "A"
+    },
+    {
+      "number": 5,
+      "question": "Why is understanding the loading and unloading procedures so critical?",
+      "answer_a": "Because only high school students understand how to cross the road.",
+      "answer_b": "Because more students are killed while getting on and off a school bus each year.",
+      "answer_c": "Because motorists ignore students walking to school.",
+      "correct_answer_num": "2",
+      "correct_answer_letter": "B"
+    },
+    {
+      "number": 6,
+      "question": "Where does the properly adjusted outside left and right side flat mirrors enable visibility?",
+      "answer_a": "Along the sides of the bus and the rear tires touching the ground.",
+      "answer_b": "200 feet or 2 bus lengths behind the bus.",
+      "answer_c": "Along the sides of the bus, 200 feet or 4 bus lengths behind the bus and the rear tires touching the ground.",
+      "correct_answer_num": "3",
+      "correct_answer_letter": "C"
+    },
+    {
+      "number": 7,
+      "question": "The school bus driver must perform pre-trip inspection:",
+      "answer_a": "Weekly.",
+      "answer_b": "Daily.",
+      "answer_c": "Before every trip.",
+      "correct_answer_num": "3",
+      "correct_answer_letter": "C"
+    },
+    {
+      "number": 8,
+      "question": "Where are children in the most danger outside of the school bus?",
+      "answer_a": "The area to the left of the bus because of the passing vehicles.",
+      "answer_b": "The front and rear areas of the bus.",
+      "answer_c": "Anywhere outside of the bus defined as the danger zone.",
+      "correct_answer_num": "3",
+      "correct_answer_letter": "C"
+    },
+    {
+      "number": 9,
+      "question": "Why should a post-trip inspection be performed?",
+      "answer_a": "To check for sleeping students or articles left in the bus.",
+      "answer_b": "To check for mechanical damage or vandalism to the bus.",
+      "answer_c": "Both A and B.",
+      "correct_answer_num": "3",
+      "correct_answer_letter": "C"
+    },
+    {
+      "number": 10,
+      "question": "Who should make a final decision that it is safe to proceed across a passive crossing?",
+      "answer_a": "The school bus driver.",
+      "answer_b": "The dispatcher.",
+      "answer_c": "None of the above.",
+      "correct_answer_num": "1",
+      "correct_answer_letter": "A"
+    },
+    {
+      "number": 11,
+      "question": "If a student or students must cross the roadway, they should walk approximately ___ feet away from the side of the bus.",
+      "answer_a": "10",
+      "answer_b": "15",
+      "answer_c": "5",
+      "correct_answer_num": "1",
+      "correct_answer_letter": "A"
+    },
+    {
+      "number": 12,
+      "question": "Vehicles must remain stopped until all red loading lights have been turned off.",
+      "answer_a": "True",
+      "answer_b": "False",
+      "answer_c": "",
+      "correct_answer_num": "1",
+      "correct_answer_letter": "A"
+    },
+    {
+      "number": 13,
+      "question": "Which of the following procedures should be followed when driving a school bus in high winds?",
+      "answer_a": "Avoid pulling off the road to wait.",
+      "answer_b": "Keep a strong grip on the steering wheel and try to anticipate gusts.",
+      "answer_c": "Speed up to get away from the wind as quickly as possible.",
+      "correct_answer_num": "2",
+      "correct_answer_letter": "B"
+    },
+    {
+      "number": 14,
+      "question": "Which of the following is a recommended procedure when loading students at school?",
+      "answer_a": "Ensure the ignition switch is turned on.",
+      "answer_b": "Remove the key from the ignition if you are leaving the driver's compartment.",
+      "answer_c": "Position yourself inside the bus to direct seat assignments.",
+      "correct_answer_num": "2",
+      "correct_answer_letter": "B"
+    },
+    {
+      "number": 15,
+      "question": "Which of the following statements about bus evacuation procedures is true?",
+      "answer_a": "If time allows, notify the dispatch office of evacuation location, conditions, and type of assistance needed.",
+      "answer_b": "If time allows, walk through the bus and close all windows.",
+      "answer_c": "If time allows, set flares out before evacuating the bus.",
+      "correct_answer_num": "1",
+      "correct_answer_letter": "A"
+    },
+    {
+      "number": 16,
+      "question": "Immediately after stopping you should:",
+      "answer_a": "Tell the children to stand back until you are ready for them to load.",
+      "answer_b": "Open entrance door slightly to activate the stop arm and overhead red warning lights.",
+      "answer_c": "Get the children onto the bus as quickly as possible.",
+      "correct_answer_num": "3",
+      "correct_answer_letter": "C"
+    },
+    {
+      "number": 17,
+      "question": "To be a school driver individual must pass the following written tests:",
+      "answer_a": "CDL General Knowledge, Passenger endorsement, School bus endorsement.",
+      "answer_b": "CDL General Knowledge, Air Brakes endorsement, School bus endorsement.",
+      "answer_c": "CDL General Knowledge, Hazardous materials endorsement, School bus endorsement.",
+      "correct_answer_num": "1",
+      "correct_answer_letter": "A"
+    },
+    {
+      "number": 18,
+      "question": "The outside left and right side convex mirrors, which are below the outside flat mirrors, should be positioned to see:",
+      "answer_a": "The right front and the left rear tires touching the ground.",
+      "answer_b": "200 feet behind the bus.",
+      "answer_c": "The entire side of the bus up to the mirror mounts.",
+      "correct_answer_num": "3",
+      "correct_answer_letter": "C"
+    },
+    {
+      "number": 19,
+      "question": "What color are all school buses painted?",
+      "answer_a": "Fluorescent yellow.",
+      "answer_b": "Orange yellow.",
+      "answer_c": "National school bus yellow.",
+      "correct_answer_num": "3",
+      "correct_answer_letter": "C"
+    },
+    {
+      "number": 20,
+      "question": "What is the value of the overhead rearview mirror inside of the bus?",
+      "answer_a": "To monitor passenger activity.",
+      "answer_b": "To monitor the driver's appearance.",
+      "answer_c": "To provide visibility directly in the back of the bus.",
+      "correct_answer_num": "1",
+      "correct_answer_letter": "A"
+    },
+    {
+      "number": 21,
+      "question": "Which of the following statements about handling a serious problem on the bus is true?",
+      "answer_a": "If time allows, you should have the dispatcher call the student's parents and have them remove the student from the bus.",
+      "answer_b": "If you feel a student could cause a serious safety problem, you should put the student off the bus and call your dispatcher.",
+      "answer_c": "Never put a student off the bus except at designated bus stops or at school.",
+      "correct_answer_num": "3",
+      "correct_answer_letter": "C"
+    },
+    {
+      "number": 22,
+      "question": "Check that the entry door is not damaged and:",
+      "answer_a": "Operates smoothly and closes securely from the outside.",
+      "answer_b": "Operates smoothly and closes securely from the inside.",
+      "answer_c": "Operates smoothly and closes securely from the remote location.",
+      "correct_answer_num": "2",
+      "correct_answer_letter": "B"
+    },
+    {
+      "number": 23,
+      "question": "School bus is one of the safest mean of transportation. What two key factors contribute to this impressive safety record?",
+      "answer_a": "Vehicles and Police.",
+      "answer_b": "Vehicles and Drivers.",
+      "answer_c": "Vehicles and Road conditions.",
+      "correct_answer_num": "2",
+      "correct_answer_letter": "B"
+    },
+    {
+      "number": 24,
+      "question": "How far should students exit the bus and walk to?",
+      "answer_a": "The distance it takes to clear the danger zone.",
+      "answer_b": "At least 10 feet away from the side of the bus.",
+      "answer_c": "At least 8 feet away from the side of the bus.",
+      "correct_answer_num": "2",
+      "correct_answer_letter": "B"
+    },
+    {
+      "number": 25,
+      "question": "When preparing to stop you should activate flashing amber warning lights:",
+      "answer_a": "In accordance with school district policy.",
+      "answer_b": "In accordance with state law.",
+      "answer_c": "100 feet before you stop.",
+      "correct_answer_num": "2",
+      "correct_answer_letter": "B"
+    },
+    {
+      "number": 26,
+      "question": "The CDL Manual indicates the last step in picking up students at the bus stop is to:",
+      "answer_a": "Open the service door just enough to activate the alternating red lights.",
+      "answer_b": "Place transmission in Park or Neutral and set parking brake at each stop.",
+      "answer_c": "Make a final check to confirm all traffic has stopped before opening the bus door and signaling students to approach.",
+      "correct_answer_num": "3",
+      "correct_answer_letter": "C"
+    },
+    {
+      "number": 27,
+      "question": "Inspection of the school buses are made one or more times per year in order to determine whether the bus can be used to safely transport school children.",
+      "answer_a": "True",
+      "answer_b": "False",
+      "answer_c": "",
+      "correct_answer_num": "1",
+      "correct_answer_letter": "A"
+    },
+    {
+      "number": 28,
+      "question": "During loading and unloading students, you should check your mirrors.",
+      "answer_a": "Continuously.",
+      "answer_b": "After you close the door.",
+      "answer_c": "After re-enter traffic.",
+      "correct_answer_num": "1",
+      "correct_answer_letter": "A"
+    },
+    {
+      "number": 29,
+      "question": "When directing an Emergency Evacuation, who is the one that must direct the procedure?",
+      "answer_a": "Principal.",
+      "answer_b": "Students.",
+      "answer_c": "Driver.",
+      "correct_answer_num": "3",
+      "correct_answer_letter": "C"
+    },
+    {
+      "number": 30,
+      "question": "The safest speed in traffic is usually:",
+      "answer_a": "Slower than other vehicles are going.",
+      "answer_b": "Same speed as other vehicles are going.",
+      "answer_c": "Faster than other vehicles are going.",
+      "correct_answer_num": "2",
+      "correct_answer_letter": "B"
+    },
+    {
+      "number": 31,
+      "question": "Crossing railroad tracks represents one of the greatest hazards because:",
+      "answer_a": "Mass casualties and fatalities are concerned.",
+      "answer_b": "Drivers do not comply with crossing rules.",
+      "answer_c": "Most of the railroad crossings do not have gates.",
+      "correct_answer_num": "1",
+      "correct_answer_letter": "A"
+    },
+    {
+      "number": 32,
+      "question": "If there is no traffic light or attendant, stop for a draw bridge about ____ feet from the draw.",
+      "answer_a": "25",
+      "answer_b": "50",
+      "answer_c": "100",
+      "correct_answer_num": "2",
+      "correct_answer_letter": "B"
+    },
+    {
+      "number": 33,
+      "question": "Shifting gears in a bus is not permitted when:",
+      "answer_a": "Driving down a hill.",
+      "answer_b": "Crossing railroad tracks.",
+      "answer_c": "Crossing a bridge.",
+      "correct_answer_num": "2",
+      "correct_answer_letter": "B"
+    },
+    {
+      "number": 34,
+      "question": "The golden rule for school buses when approaching and crossing railroad tracks is:",
+      "answer_a": "Stop, go and stop.",
+      "answer_b": "Stop, look and listen.",
+      "answer_c": "Stop, look and turn on the radio.",
+      "correct_answer_num": "2",
+      "correct_answer_letter": "B"
+    },
+    {
+      "number": 35,
+      "question": "Which of the following is a recommended procedure when unloading students at school?",
+      "answer_a": "Have the students remain seated until they are told to exit.",
+      "answer_b": "Put the transmission in neutral gear and your foot on the brake.",
+      "answer_c": "Position yourself outside the bus in front of crossover mirrors to supervise unloading.",
+      "correct_answer_num": "1",
+      "correct_answer_letter": "A"
+    },
+    {
+      "number": 36,
+      "question": "After deciding the type of an evacuation that is necessary, the next step you must take is:",
+      "answer_a": "Notifying the dispatch office of the evacuation.",
+      "answer_b": "Securing the bus.",
+      "answer_c": "Dangling the radio microphone out of the driver's window for later use.",
+      "correct_answer_num": "2",
+      "correct_answer_letter": "B"
+    },
+    {
+      "number": 37,
+      "question": "Which of these statements about passive highway-rail crossings is true:",
+      "answer_a": "Passive crossing do not have crossbuck signs.",
+      "answer_b": "Passive crossing do not have any type of gates and signals.",
+      "answer_c": "Drivers do not need to stop at passive crossings if they do not see a train.",
+      "correct_answer_num": "2",
+      "correct_answer_letter": "B"
+    },
+    {
+      "number": 38,
+      "question": "All mirrors should be viewed in what manner?",
+      "answer_a": "Simultaneously every 4 seconds.",
+      "answer_b": "In a logical sequence checking traffic and passengers every 5 seconds.",
+      "answer_c": "In a logical sequence to ensure that a child or object is not in any of the danger zone.",
+      "correct_answer_num": "3",
+      "correct_answer_letter": "C"
+    },
+    {
+      "number": 39,
+      "question": "What is a passive Railroad Crossing?",
+      "answer_a": "A Railroad Crossing that is no longer in use.",
+      "answer_b": "A Railroad Crossing that does not have any type of traffic control device.",
+      "answer_c": "A Railroad Crossing that has a traffic control device installed at the crossing to regulate traffic.",
+      "correct_answer_num": "2",
+      "correct_answer_letter": "B"
+    },
+    {
+      "number": 40,
+      "question": "When driving a bus across the railroad tracks you:",
+      "answer_a": "Do not have to stop but must slow down on tracks where a crossing gate on a upright position.",
+      "answer_b": "May sometime stop within 75 feet of the tracks",
+      "answer_c": "You should never change gear on a bus with a manual transmission",
+      "correct_answer_num": "3",
+      "correct_answer_letter": "C"
+    },
+    {
+      "number": 41,
+      "question": "Which of the following information will confirm you are driving a vehicle with antilock brakes?",
+      "answer_a": "Red indicator lamps on the brake cylinder.",
+      "answer_b": "Certification on the driver-side door.",
+      "answer_c": "A yellow ABS malfunction lamps on the instrument panel will light when you start engine.",
+      "correct_answer_num": "3",
+      "correct_answer_letter": "C"
+    },
+    {
+      "number": 42,
+      "question": "What is an example of mandatory evacuation?",
+      "answer_a": "There is no radio communication with base.",
+      "answer_b": "There are community adults on the scene.",
+      "answer_c": "The bus is stalled on or adjacent to a railroad highway crossing.",
+      "correct_answer_num": "3",
+      "correct_answer_letter": "C"
+    },
+    {
+      "number": 43,
+      "question": "A school bus driver has many responsibility, not the least of which is public relation.",
+      "answer_a": "True",
+      "answer_b": "False",
+      "answer_c": "",
+      "correct_answer_num": "1",
+      "correct_answer_letter": "A"
+    },
+    {
+      "number": 44,
+      "question": "What is the safest way to handle unruly behavior on the bus?",
+      "answer_a": "Keep checking the rear view mirror so you can see what is happening and report to the principal.",
+      "answer_b": "Pull of the road in safe direction, secure the bus, stand up and firmly tell the students what behavior you expect of them.",
+      "answer_c": "Have the unruly students move to the front of the bus.",
+      "correct_answer_num": "3",
+      "correct_answer_letter": "C"
+    },
+    {
+      "number": 45,
+      "question": "Students must walk at least how many feet in front of the school bus to cross the road?",
+      "answer_a": "8 ft.",
+      "answer_b": "10 ft.",
+      "answer_c": "12 ft.",
+      "correct_answer_num": "2",
+      "correct_answer_letter": "B"
+    },
+    {
+      "number": 46,
+      "question": "At a railroad crossing the bus is required to stop at the stop line or, if there is no clearly marked stop line, what is the required minimum and maximum stopping distance?",
+      "answer_a": "No closer than 15 feet and no further than 30 feet, where you have the best view of the tracks.",
+      "answer_b": "No closer than 10 feet and no further than 40 feet, where you have the best view of the tracks.",
+      "answer_c": "No closer than 15 feet and no further than 50 feet, where you have the best view of the tracks.",
+      "correct_answer_num": "3",
+      "correct_answer_letter": "C"
+    },
+    {
+      "number": 47,
+      "question": "School bus must have at least how many emergency exits?",
+      "answer_a": "4.",
+      "answer_b": "1.",
+      "answer_c": "2.",
+      "correct_answer_num": "1",
+      "correct_answer_letter": "A"
+    },
+    {
+      "number": 48,
+      "question": "Which of the following statements about special dangers of loading and unloading is true?",
+      "answer_a": "Students should be told to leave any dropped object and move to a point of safety out of the danger zones and get the driver's attention to retrieve the object.",
+      "answer_b": "Students should be told to pick up any dropped object as long as it is not under the bus.",
+      "answer_c": "Students should be told to NOT use the handrail when exiting the bus due to the possibility of it causing a clothing hang-up.",
+      "correct_answer_num": "1",
+      "correct_answer_letter": "A"
+    },
+    {
+      "number": 49,
+      "question": "Which of the following is a reason to evacuate a school bus?",
+      "answer_a": "The bus is stalled on the shoulder of a 4 lane divided highway and it is getting hot inside.",
+      "answer_b": "The bus' ABS warning light is on.",
+      "answer_c": "The bus is stalled on railroad trucks and there is no train in sight.",
+      "correct_answer_num": "3",
+      "correct_answer_letter": "C"
+    },
+    {
+      "number": 50,
+      "question": "School buses are equipped with more safety equipment than any other vehicle on the road.",
+      "answer_a": "True.",
+      "answer_b": "False.",
+      "answer_c": "",
+      "correct_answer_num": "1",
+      "correct_answer_letter": "A"
+    },
+    {
+      "number": 51,
+      "question": "In rainy weather the roads are most slippery when:",
+      "answer_a": "It's been raining for hours.",
+      "answer_b": "When rain begins to fall after a period of dry weather.",
+      "answer_c": "Immediately after the rain stops.",
+      "correct_answer_num": "2",
+      "correct_answer_letter": "B"
+    },
+    {
+      "number": 52,
+      "question": "What should you do if you have lost ABS control at one or more wheels?",
+      "answer_a": "Call dispatch to report the problem.",
+      "answer_b": "Drive normally because you still have regular brakes but have system service soon.",
+      "answer_c": "Drive faster so your ABS yellow malfunction lamp will go out.",
+      "correct_answer_num": "2",
+      "correct_answer_letter": "B"
+    },
+    {
+      "number": 53,
+      "question": "If the gates at a railroad-highway crossing appear to the stuck in the down position, you should:",
+      "answer_a": "Wait for a few minutes to make sure there is no train, then drive around the gate.",
+      "answer_b": "Ask another motorist to assist you in crossing.",
+      "answer_c": "Radio your dispatcher or call for help from a law enforcement officer.",
+      "correct_answer_num": "3",
+      "correct_answer_letter": "C"
+    },
+    {
+      "number": 54,
+      "question": "What do the outside left and right side cross view mirrors do?",
+      "answer_a": "They are used to see the \"danger zone\" area directly in front of the bus.",
+      "answer_b": "Present a view of people and objects that does not accurately reflect their size and distance from the bus.",
+      "answer_c": "All of the above.",
+      "correct_answer_num": "3",
+      "correct_answer_letter": "C"
+    },
+    {
+      "number": 55,
+      "question": "By law, school buses must be equipped with an _______ lights overhead warning system as a method of controlling traffic at a school bus stop.",
+      "answer_a": "Four",
+      "answer_b": "Six",
+      "answer_c": "Eight",
+      "correct_answer_num": "3",
+      "correct_answer_letter": "C"
+    },
+    {
+      "number": 56,
+      "question": "When approaching a school bus stop you should activate your overhead amber light how far from the bus stop?",
+      "answer_a": "100 ft.",
+      "answer_b": "200 ft.",
+      "answer_c": "300 ft.",
+      "correct_answer_num": "3",
+      "correct_answer_letter": "C"
+    },
+    {
+      "number": 57,
+      "question": "The CDL Manual indicates that hazard lights should be activated at least ____ feet before a railroad-highway crossing.",
+      "answer_a": "200",
+      "answer_b": "300",
+      "answer_c": "400",
+      "correct_answer_num": "1",
+      "correct_answer_letter": "A"
+    },
+    {
+      "number": 58,
+      "question": "What school bus accidents should be reported?",
+      "answer_a": "None.",
+      "answer_b": "Only if there is injury.",
+      "answer_c": "All.",
+      "correct_answer_num": "3",
+      "correct_answer_letter": "C"
+    },
+    {
+      "number": 59,
+      "question": "How should you brake in a bus with ABS brakes?",
+      "answer_a": "Pump the brakes in an emergency situation.",
+      "answer_b": "Apply the brakes as usual.",
+      "answer_c": "Apply the brakes and back off the brakes prior to the final break, to stop.",
+      "correct_answer_num": "2",
+      "correct_answer_letter": "B"
+    },
+    {
+      "number": 60,
+      "question": "Only some of the school bus driver are required to participate in In-service training program.",
+      "answer_a": "True",
+      "answer_b": "False",
+      "answer_c": "",
+      "correct_answer_num": "2",
+      "correct_answer_letter": "B"
+    },
+    {
+      "number": 61,
+      "question": "Where are blind spot of the bus?",
+      "answer_a": "In the rear of the bus and could extend up to 400 feet depending on the width of the bus.",
+      "answer_b": "Immediately below and in front of each mirror and directly in back of the rear bumper.",
+      "answer_c": "Both, A and B.",
+      "correct_answer_num": "3",
+      "correct_answer_letter": "C"
+    },
+    {
+      "number": 62,
+      "question": "Why is the proper adjustment and use of all mirrors so vital to the safe operation of the school bus?",
+      "answer_a": "In order to observe the danger zone around the bus.",
+      "answer_b": "In order to clear up blind spots around the bus.",
+      "answer_c": "In order to observe the danger zone around the bus and look for the students, traffic and other objects in this area.",
+      "correct_answer_num": "3",
+      "correct_answer_letter": "C"
+    },
+    {
+      "number": 63,
+      "question": "Many buses have curved (convex or spot) mirrors. These mirrors:",
+      "answer_a": "Are against the law in some states.",
+      "answer_b": "Make things seem smaller and further away than they really are.",
+      "answer_c": "Do not need to be checked often because they show a larger area.",
+      "correct_answer_num": "2",
+      "correct_answer_letter": "B"
+    },
+    {
+      "number": 64,
+      "question": "If your antilock braking systems malfunctions, you should:",
+      "answer_a": "Stop bus and call your dispatcher.",
+      "answer_b": "Drive at a lower speed and wait for normal maintenance.",
+      "answer_c": "Drive normally, but get the system serviced as soon as possible.",
+      "correct_answer_num": "3",
+      "correct_answer_letter": "C"
+    },
+    {
+      "number": 65,
+      "question": "The outside left and right side crossover mirrors are mounted on the front corners of the bus. You should position them so you can see:",
+      "answer_a": "The right front and the left front tires touching the ground.",
+      "answer_b": "The entire area to the rear of the mirror along the side of the bus.",
+      "answer_c": "200 feet behind the bus.",
+      "correct_answer_num": "1",
+      "correct_answer_letter": "A"
+    },
+    {
+      "number": 66,
+      "question": "The properly adjusted outside left and right side convex mirrors allow visibility in what area?",
+      "answer_a": "The entire side of the bus up to the front tires at ground level, front of the rear tires touching the ground and at least one traffic lane on either side of the bus.",
+      "answer_b": "The area directly in front of the bus.",
+      "answer_c": "Front of the rear tires touching the ground, the entire side of the bus up to the mirror mounts and at least one traffic lane on either side of the bus.",
+      "correct_answer_num": "3",
+      "correct_answer_letter": "C"
+    },
+    {
+      "number": 67,
+      "question": "The maximum distance you should stop away from a railroad crossing is:",
+      "answer_a": "20 feet.",
+      "answer_b": "50 feet.",
+      "answer_c": "70 feet.",
+      "correct_answer_num": "2",
+      "correct_answer_letter": "B"
+    },
+    {
+      "number": 68,
+      "question": "The blind spot behind the bus could extend up to ____ feet behind the bus.",
+      "answer_a": "100",
+      "answer_b": "200",
+      "answer_c": "400",
+      "correct_answer_num": "3",
+      "correct_answer_letter": "C"
+    },
+    {
+      "number": 69,
+      "question": "When you are unloading students along the route and cannot account for a student outside the bus, you should:",
+      "answer_a": "Secure the bus and check the mirrors again.",
+      "answer_b": "Ask students on the bus if they can see the student.",
+      "answer_c": "Secure the bus and check around and underneath the bus.",
+      "correct_answer_num": "3",
+      "correct_answer_letter": "C"
+    },
+    {
+      "number": 70,
+      "question": "You should always slow down and check for other vehicles at:",
+      "answer_a": "railroad crossings marked as 'exempt'.",
+      "answer_b": "unattended drawbridges.",
+      "answer_c": "railroad trucks.",
+      "correct_answer_num": "1",
+      "correct_answer_letter": "A"
+    },
+    {
+      "number": 71,
+      "question": "At bus stop where more than one is unloaded, which procedure is most likely to prevent an unloading accident?",
+      "answer_a": "Students cross the street one at a time, not as a group.",
+      "answer_b": "Driver count students as they disembark, and re-count before moving the bus.",
+      "answer_c": "Drivers ensures students are seated on the bus before leaving the stop.",
+      "correct_answer_num": "2",
+      "correct_answer_letter": "B"
+    },
+    {
+      "number": 72,
+      "question": "On a two-way street or highway, only vehicle moving in the same direction as the school bus must stop for a legally stopped school bus displaying red loading lights and stop signal arm.",
+      "answer_a": "True.",
+      "answer_b": "False.",
+      "answer_c": "",
+      "correct_answer_num": "2",
+      "correct_answer_letter": "B"
+    },
+    {
+      "number": 73,
+      "question": "How often should you check your mirrors?",
+      "answer_a": "Only before each trip.",
+      "answer_b": "Every 5 - 8 seconds.",
+      "answer_c": "Every 12 - 15 seconds.",
+      "correct_answer_num": "3",
+      "correct_answer_letter": "C"
+    },
+    {
+      "number": 74,
+      "question": "When vehicles are travelling in the same direction as a school bus displaying red loading lights and extended stop arm, they must stop if the street or highway is a four-lane which is divided by a raised median.",
+      "answer_a": "True",
+      "answer_b": "False",
+      "answer_c": "",
+      "correct_answer_num": "1",
+      "correct_answer_letter": "A"
+    },
+    {
+      "number": 75,
+      "question": "Which of the following items are prohibited in a school bus?",
+      "answer_a": "Guns.",
+      "answer_b": "Large class projects.",
+      "answer_c": "Both, A and B.",
+      "correct_answer_num": "3",
+      "correct_answer_letter": "C"
+    },
+    {
+      "number": 76,
+      "question": "What is the definition for reaction distance?",
+      "answer_a": "The distance the driver travels before they realize there is a discipline problem.",
+      "answer_b": "The distance they travel after applying the brakes.",
+      "answer_c": "They distance traveled while moving their foot from accelerator to the brake pedal.",
+      "correct_answer_num": "3",
+      "correct_answer_letter": "C"
+    },
+    {
+      "number": 77,
+      "question": "A battery box check is important. The battery must be secure, connection must be tight and cell caps must be present. In addition these items should be checked:",
+      "answer_a": "Battery connection should show signs of excessive wear.",
+      "answer_b": "Battery connections should not show signs of excessive corrosion, but the battery box and cover or door is unimportant.",
+      "answer_c": "Battery connections should not show signs of excessive corrosion, and the battery box and cover or door should not be damaged and should be secure.",
+      "correct_answer_num": "3",
+      "correct_answer_letter": "C"
+    },
+    {
+      "number": 78,
+      "question": "A school bus driver does not have to wear a seat belt while loading or unloading students.",
+      "answer_a": "True.",
+      "answer_b": "False.",
+      "answer_c": "",
+      "correct_answer_num": "2",
+      "correct_answer_letter": "B"
+    },
+    {
+      "number": 79,
+      "question": "During loading or unloading procedure the students should cross the road in front of the bus within _____ feet:",
+      "answer_a": "6",
+      "answer_b": "8",
+      "answer_c": "10",
+      "correct_answer_num": "3",
+      "correct_answer_letter": "C"
+    },
+    {
+      "number": 80,
+      "question": "When stopping at a railroad-highway crossing, drivers must stop no close than:",
+      "answer_a": "10 feet from the trucks.",
+      "answer_b": "20 feet from the trucks.",
+      "answer_c": "15 feet from the trucks.",
+      "correct_answer_num": "3",
+      "correct_answer_letter": "C"
+    },
+    {
+      "number": 81,
+      "question": "What is the most important reason for doing a school bus inspection?",
+      "answer_a": "To give the mechanic something to do.",
+      "answer_b": "To assist the principal with their report.",
+      "answer_c": "For safety required by Federal, State and local laws.",
+      "correct_answer_num": "3",
+      "correct_answer_letter": "C"
+    },
+    {
+      "number": 82,
+      "question": "When checking the handicap lift the things you should look for are:",
+      "answer_a": "Leaking, damaged or missing wheelchairs.",
+      "answer_b": "Leaking, damaged or missing parts and make sure that the lift is fully retracted and latched.",
+      "answer_c": "Leaking, damaged or missing parts and make sure that the lift is 25% retracted and latched.",
+      "correct_answer_num": "2",
+      "correct_answer_letter": "B"
+    },
+    {
+      "number": 83,
+      "question": "When vehicles are travelling in the same direction as a school bus displaying its yellow warning lights that has not yet come to a complete stop, they must stop if the street or highway is a four-lane which is divided by an unpaved (grassy) median at least five-feet wide.",
+      "answer_a": "True",
+      "answer_b": "False",
+      "answer_c": "",
+      "correct_answer_num": "2",
+      "correct_answer_letter": "B"
+    },
+    {
+      "number": 84,
+      "question": "When should you check your mirrors:",
+      "answer_a": "right after starting a lane change.",
+      "answer_b": "as you are preparing to stop.",
+      "answer_c": "regularly as part of your scan for potential hazards.",
+      "correct_answer_num": "3",
+      "correct_answer_letter": "C"
+    },
+    {
+      "number": 85,
+      "question": "Using mirrors properly is an important driving skill. Using mirror is especially important when?",
+      "answer_a": "Backing up.",
+      "answer_b": "Picking up and discharging passengers.",
+      "answer_c": "All of the above.",
+      "correct_answer_num": "3",
+      "correct_answer_letter": "C"
+    },
+    {
+      "number": 86,
+      "question": "When should you activate your alternating flashing amber warning lights?",
+      "answer_a": "100 to 300 feet before school bus stop.",
+      "answer_b": "300 to 500 before school bus stop.",
+      "answer_c": "None of the above.",
+      "correct_answer_num": "1",
+      "correct_answer_letter": "A"
+    },
+    {
+      "number": 87,
+      "question": "Most States require school bus drivers take a physical examination:",
+      "answer_a": "Every 5 years.",
+      "answer_b": "Annually.",
+      "answer_c": "Every 3 years.",
+      "correct_answer_num": "2",
+      "correct_answer_letter": "B"
+    },
+    {
+      "number": 88,
+      "question": "What are three factors to consider when calculating braking distance?",
+      "answer_a": "Driver reaction distance, vehicle braking distance, total stopping distance.",
+      "answer_b": "Driver reaction distance, vehicle reaction distance, total stopping distance.",
+      "answer_c": "Driver reaction distance, vehicle braking distance, vehicle reaction distance.",
+      "correct_answer_num": "1",
+      "correct_answer_letter": "A"
+    },
+    {
+      "number": 89,
+      "question": "When water collects on the road and the wheels lose contact with the road it is called:",
+      "answer_a": "Hydro boating.",
+      "answer_b": "Sliding.",
+      "answer_c": "Hydroplaning.",
+      "correct_answer_num": "3",
+      "correct_answer_letter": "C"
+    },
+    {
+      "number": 90,
+      "question": "Which of the following is a recommended procedure for conducting a post-trip inspection?",
+      "answer_a": "Sweep and clean the inside of the bus.",
+      "answer_b": "Any problem or special situation should be noted and reported monthly.",
+      "answer_c": "You should walk through the bus and around the bus.",
+      "correct_answer_num": "3",
+      "correct_answer_letter": "C"
+    },
+    {
+      "number": 91,
+      "question": "Which of the following statements best explains what to do when a school bus stalls on the tracks at a railroad-highway crossing?",
+      "answer_a": "Driver should keep everyone quiet and call the dispatcher for direction.",
+      "answer_b": "Driver should evacuate the bus and have students from in a group at the back of the bus.",
+      "answer_c": "Driver should evacuate the bus and move students away from the trucks on an angle toward the oncoming train.",
+      "correct_answer_num": "3",
+      "correct_answer_letter": "C"
+    },
+    {
+      "number": 92,
+      "question": "The school bus driver may be the only contact person from school system some parents meet. The percentage of such parents is as high as:",
+      "answer_a": "50%",
+      "answer_b": "65%",
+      "answer_c": "85%",
+      "correct_answer_num": "3",
+      "correct_answer_letter": "C"
+    },
+    {
+      "number": 93,
+      "question": "When vehicles are travelling in the same direction as a legally stopped school bus displaying red loading lights and extended stop arm, they do not have to stop if the street or highway is a four-lane which is divided by an unpaved (grassy) median at least five-feet wide.",
+      "answer_a": "True",
+      "answer_b": "False",
+      "answer_c": "",
+      "correct_answer_num": "2",
+      "correct_answer_letter": "B"
+    },
+    {
+      "number": 94,
+      "question": "The bus driver must accept responsibility for supervising and controlling students while on the bus route. Who is the person in charge?",
+      "answer_a": "Bus driver.",
+      "answer_b": "Students on the bus.",
+      "answer_c": "Parents of the students on the bus.",
+      "correct_answer_num": "1",
+      "correct_answer_letter": "A"
+    },
+    {
+      "number": 95,
+      "question": "Antilock braking systems:",
+      "answer_a": "Work only when you activate the in-cab switch.",
+      "answer_b": "Shorting your stopping distance.",
+      "answer_c": "Keep your wheels from locking up during hard brake applications.",
+      "correct_answer_num": "3",
+      "correct_answer_letter": "C"
+    },
+    {
+      "number": 96,
+      "question": "In addition to checking for spare electrical fuses, three red reflective triangles and a properly charged and rated fire extinguisher, school bus driver must also inspect the following emergency equipment:",
+      "answer_a": "Three red burning flares, safety belts in all seats.",
+      "answer_b": "Three flares of any type and alcohol.",
+      "answer_c": "Three red burning flares, a nine-item first-aid kit.",
+      "correct_answer_num": "3",
+      "correct_answer_letter": "C"
+    }
+  ]
+}

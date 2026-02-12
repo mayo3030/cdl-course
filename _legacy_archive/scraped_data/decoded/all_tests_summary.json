@@ -1,0 +1,34 @@
+{
+  "General Knowledge": {
+    "file": "gk_.js",
+    "total_questions": 305
+  },
+  "Air Brakes": {
+    "file": "ab_.js",
+    "total_questions": 65
+  },
+  "Combination Vehicles": {
+    "file": "cv_.js",
+    "total_questions": 76
+  },
+  "Transporting Passengers": {
+    "file": "tp_.js",
+    "total_questions": 65
+  },
+  "Hazardous Materials": {
+    "file": "hm_.js",
+    "total_questions": 72
+  },
+  "Tank Vehicles": {
+    "file": "tv_.js",
+    "total_questions": 43
+  },
+  "Double Triple": {
+    "file": "db_.js",
+    "total_questions": 44
+  },
+  "School Bus": {
+    "file": "sb_.js",
+    "total_questions": 96
+  }
+}

@@ -1,0 +1,225 @@
+{
+  "total_questions": 766,
+  "unique_questions": 740,
+  "duplicate_count": 26,
+  "by_category": {
+    "General Knowledge": 305,
+    "Air Brakes": 65,
+    "Combination Vehicles": 76,
+    "Transporting Passengers": 65,
+    "Hazardous Materials": 72,
+    "Tank Vehicles": 43,
+    "Double Triple": 44,
+    "School Bus": 96
+  },
+  "duplicates": [
+    {
+      "question": "Which of these is true about hazardous materials:",
+      "count": 2,
+      "categories": [
+        "General Knowledge",
+        "Hazardous Materials"
+      ]
+    },
+    {
+      "question": "You do NOT have a Hazardous Materials Endorsement on your Commercial Driver's License. You are asked to deliver hazardous materials in a placarded vehicle. You should:",
+      "count": 2,
+      "categories": [
+        "General Knowledge",
+        "Hazardous Materials"
+      ]
+    },
+    {
+      "question": "You are driving a heavy vehicle. You must exit a highway using an off-ramp that curves downhill. You should:",
+      "count": 2,
+      "categories": [
+        "General Knowledge",
+        "General Knowledge"
+      ]
+    },
+    {
+      "question": "Which of these statements about speed management is true?",
+      "count": 2,
+      "categories": [
+        "General Knowledge",
+        "General Knowledge"
+      ]
+    },
+    {
+      "question": "Where must you keep shipping papers when transporting hazardous materials?",
+      "count": 2,
+      "categories": [
+        "General Knowledge",
+        "Hazardous Materials"
+      ]
+    },
+    {
+      "question": "If you are not sure what to use to put out the hazardous material fire, you should:",
+      "count": 2,
+      "categories": [
+        "General Knowledge",
+        "Hazardous Materials"
+      ]
+    },
+    {
+      "question": "You do NOT have a Hazardous Materials Endorsement on your Commercial Driver's License. You can drive a vehicle hauling hazardous materials when:",
+      "count": 2,
+      "categories": [
+        "General Knowledge",
+        "Hazardous Materials"
+      ]
+    },
+    {
+      "question": "One reason that dry bulk tanks require special care is:",
+      "count": 2,
+      "categories": [
+        "General Knowledge",
+        "Tank Vehicles"
+      ]
+    },
+    {
+      "question": "The front trailer supports are up and the trailer is resting on the tractor. Make sure:",
+      "count": 2,
+      "categories": [
+        "Combination Vehicles",
+        "Combination Vehicles"
+      ]
+    },
+    {
+      "question": "Off-tracking or \"cheating\" causes of which of these to follow the wider path while making a turn?",
+      "count": 2,
+      "categories": [
+        "Combination Vehicles",
+        "Double Triple"
+      ]
+    },
+    {
+      "question": "When driving a set of doubles, it is necessary to close the ____ shut-off valve in the last trailer.",
+      "count": 2,
+      "categories": [
+        "Combination Vehicles",
+        "Double Triple"
+      ]
+    },
+    {
+      "question": "When coupling, the proper position of the fifth wheel is:",
+      "count": 2,
+      "categories": [
+        "Combination Vehicles",
+        "Combination Vehicles"
+      ]
+    },
+    {
+      "question": "When should you check your mirrors:",
+      "count": 2,
+      "categories": [
+        "Transporting Passengers",
+        "School Bus"
+      ]
+    },
+    {
+      "question": "You should always slow down and check for other vehicles at:",
+      "count": 2,
+      "categories": [
+        "Transporting Passengers",
+        "School Bus"
+      ]
+    },
+    {
+      "question": "The maximum distance you should stop away from a railroad crossing is:",
+      "count": 2,
+      "categories": [
+        "Transporting Passengers",
+        "School Bus"
+      ]
+    },
+    {
+      "question": "Shifting gears in a bus is not permitted when:",
+      "count": 2,
+      "categories": [
+        "Transporting Passengers",
+        "School Bus"
+      ]
+    },
+    {
+      "question": "Many buses have curved (convex or spot) mirrors. These mirrors:",
+      "count": 2,
+      "categories": [
+        "Transporting Passengers",
+        "School Bus"
+      ]
+    },
+    {
+      "question": "To stop for the railroad tracks, you should stop ________ feet before the nearest track.",
+      "count": 2,
+      "categories": [
+        "Transporting Passengers",
+        "Hazardous Materials"
+      ]
+    },
+    {
+      "question": "Which of these statements about seeing ahead is true?",
+      "count": 2,
+      "categories": [
+        "Transporting Passengers",
+        "Transporting Passengers"
+      ]
+    },
+    {
+      "question": "What are three factors to consider when calculating braking distance?",
+      "count": 2,
+      "categories": [
+        "Transporting Passengers",
+        "School Bus"
+      ]
+    },
+    {
+      "question": "Which of these will result in the best control on curves?",
+      "count": 2,
+      "categories": [
+        "Transporting Passengers",
+        "Double Triple"
+      ]
+    },
+    {
+      "question": "When driving a bus across the railroad tracks you:",
+      "count": 2,
+      "categories": [
+        "Transporting Passengers",
+        "School Bus"
+      ]
+    },
+    {
+      "question": "In rainy weather the roads are most slippery when:",
+      "count": 2,
+      "categories": [
+        "Transporting Passengers",
+        "School Bus"
+      ]
+    },
+    {
+      "question": "If there is no traffic light or attendant, stop for a draw bridge about ____ feet from the draw.",
+      "count": 2,
+      "categories": [
+        "Transporting Passengers",
+        "School Bus"
+      ]
+    },
+    {
+      "question": "Empty trucks:",
+      "count": 2,
+      "categories": [
+        "Tank Vehicles",
+        "Double Triple"
+      ]
+    },
+    {
+      "question": "Which of these statements about emergency steering is true?",
+      "count": 2,
+      "categories": [
+        "Tank Vehicles",
+        "Double Triple"
+      ]
+    }
+  ]
+}

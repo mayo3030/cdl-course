@@ -1,0 +1,16 @@
+{
+  "name": "cdl-study-pro",
+  "version": "1.0.0",
+  "description": "CDL Practice Test - Fullstack App",
+  "private": true,
+  "scripts": {
+    "backend": "cd backend && npm run dev",
+    "frontend": "cd frontend && npm run dev",
+    "dev": "npm run backend & npm run frontend",
+    "start": "concurrently \"npm run backend\" \"npm run frontend\"",
+    "install:all": "cd backend && npm install && cd ../frontend && npm install"
+  },
+  "devDependencies": {
+    "concurrently": "^9.0.0"
+  }
+}

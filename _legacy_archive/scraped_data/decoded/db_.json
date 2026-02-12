@@ -1,0 +1,402 @@
+{
+  "test_name": "Double Triple",
+  "total_questions": 44,
+  "questions": [
+    {
+      "number": 1,
+      "question": "You are driving with double trailers and must use your brakes to avoid a crash. For emergency braking you should:",
+      "answer_a": "Use controlled or stab braking.",
+      "answer_b": "Use light, steady pressure on the brake pedal.",
+      "answer_c": "Use only the trailer brakes.",
+      "correct_answer_num": "1",
+      "correct_answer_letter": "A"
+    },
+    {
+      "number": 2,
+      "question": "Which of these statements about emergency steering is true?",
+      "answer_a": "You can steer more quickly and safely if you hold the wheel with one hand.",
+      "answer_b": "You can almost always stop more quickly then you can turn.",
+      "answer_c": "If you have traffic on both sides of your vehicle and something is blocking your lane, a move to the right still be best.",
+      "correct_answer_num": "3",
+      "correct_answer_letter": "C"
+    },
+    {
+      "number": 3,
+      "question": "The converter dolly air tank drain valve on coupled double/triple trailers should be:",
+      "answer_a": "Open.",
+      "answer_b": "Closed.",
+      "answer_c": "Partially open.",
+      "correct_answer_num": "2",
+      "correct_answer_letter": "B"
+    },
+    {
+      "number": 4,
+      "question": "To check if the converter dolly is securely coupled to the rear trailer you should:",
+      "answer_a": "Release spring brakes and check the movement.",
+      "answer_b": "Pull gently against the pin of the second trailer.",
+      "answer_c": "Backup slightly and make the visual check of the coupling.",
+      "correct_answer_num": "2",
+      "correct_answer_letter": "B"
+    },
+    {
+      "number": 5,
+      "question": "You are visually checking the coupling of a converter dolly to the rear trailer. How much space should be between the upper and lower fifth wheel?",
+      "answer_a": "It depends on the load.",
+      "answer_b": "1/2 to 3/4 inch.",
+      "answer_c": "None.",
+      "correct_answer_num": "3",
+      "correct_answer_letter": "C"
+    },
+    {
+      "number": 6,
+      "question": "You are doing a walkaround inspection of a double or triple trailer rig. You should be sure the converter dolly air tank drain valves are_______ and the pintle hook is _________.",
+      "answer_a": "closed; latched",
+      "answer_b": "open; free",
+      "answer_c": "closed; free",
+      "correct_answer_num": "1",
+      "correct_answer_letter": "A"
+    },
+    {
+      "number": 7,
+      "question": "During normal operation the brakes of the double/triple trailer are controlled by:",
+      "answer_a": "Hand valve.",
+      "answer_b": "Johnson bar.",
+      "answer_c": "Foot pedal.",
+      "correct_answer_num": "3",
+      "correct_answer_letter": "C"
+    },
+    {
+      "number": 8,
+      "question": "Which of these will result in the best control on curves?",
+      "answer_a": "Brake and downshift during the curve.",
+      "answer_b": "Slow to the safe speed before entering, then accelerate slightly through the curve.",
+      "answer_c": "Slow to a safe speed before entering the curve, then coast through the curve.",
+      "correct_answer_num": "2",
+      "correct_answer_letter": "B"
+    },
+    {
+      "number": 9,
+      "question": "The best way to stop any skid is to:",
+      "answer_a": "Countersteer.",
+      "answer_b": "Restore traction to the tires.",
+      "answer_c": "Use stab or controlled braking.",
+      "correct_answer_num": "2",
+      "correct_answer_letter": "B"
+    },
+    {
+      "number": 10,
+      "question": "You are driving a set of doubles and a set of trailer wheels goes into a skid. Which of these is most likely to occur?",
+      "answer_a": "The rig will continue moving in a straight line no matter how much the steering wheel is turned.",
+      "answer_b": "The rig will stay in a straight line but slide sideways.",
+      "answer_c": "You will have a trailer jackknife.",
+      "correct_answer_num": "3",
+      "correct_answer_letter": "C"
+    },
+    {
+      "number": 11,
+      "question": "You are driving on a slippery road during the day. What does the Driver's manual say about how much space you should keep ahead of your truck?",
+      "answer_a": "Allow much more space than is needed for ideal driving conditions.",
+      "answer_b": "Allow one vehicle length for every 10,000 lbs of gross vehicle weight.",
+      "answer_c": "Add one car length for every 10 mph.",
+      "correct_answer_num": "1",
+      "correct_answer_letter": "A"
+    },
+    {
+      "number": 12,
+      "question": "Which of these is NOT a good thing to do when driving on slippery roads?",
+      "answer_a": "Use the engine brake or speed retarder.",
+      "answer_b": "Keep other traffic out of your side space.",
+      "answer_c": "Use a light tap on the accelerator and brake pedal.",
+      "correct_answer_num": "1",
+      "correct_answer_letter": "A"
+    },
+    {
+      "number": 13,
+      "question": "When testing the coupling of the double trailer the landing gears of the rear trailer should be:",
+      "answer_a": "Fully lowered.",
+      "answer_b": "Slightly raised.",
+      "answer_c": "Fully raised.",
+      "correct_answer_num": "2",
+      "correct_answer_letter": "B"
+    },
+    {
+      "number": 14,
+      "question": "You must drive through deep or flowing water. You should NOT:",
+      "answer_a": "Use a low gear.",
+      "answer_b": "Keep gentle pressure on the brakes while going through the water and for a short distance after coming out.",
+      "answer_c": "Drive through quickly.",
+      "correct_answer_num": "3",
+      "correct_answer_letter": "C"
+    },
+    {
+      "number": 15,
+      "question": "When you turn with the tractor/triple trailer combination the wheels that off-track (cheat) the most are:",
+      "answer_a": "The rear wheels of the tractor.",
+      "answer_b": "The wheels of the first trailer.",
+      "answer_c": "The wheels of the last trailer.",
+      "correct_answer_num": "3",
+      "correct_answer_letter": "C"
+    },
+    {
+      "number": 16,
+      "question": "How can you be sure you supplied air to a second trailer?",
+      "answer_a": "Go to the rear of the second trailer and open the emergency line shut-off valve.",
+      "answer_b": "Open the hand valve with the rig parked and watch for movement.",
+      "answer_c": "Watch for a drop of 30 psi on the air gauge for each trailer.",
+      "correct_answer_num": "1",
+      "correct_answer_letter": "A"
+    },
+    {
+      "number": 17,
+      "question": "Before you can supply air to the air tanks of a second trailer you need to:",
+      "answer_a": "Open the shut-off valves at the rear of both trailers.",
+      "answer_b": "Open the shut-off valves at the rear of the first trailer and close the shut-off valves at the rear of the second trailer.",
+      "answer_c": "Close the shut-off valves at the rear of the first trailer and open the shut-off valves at the rear of the second trailer.",
+      "correct_answer_num": "2",
+      "correct_answer_letter": "B"
+    },
+    {
+      "number": 18,
+      "question": "When does the Driver's Manual say you should disable the steering axle brake?",
+      "answer_a": "Never.",
+      "answer_b": "When the road is slippery.",
+      "answer_c": "When all of the trailers have brakes.",
+      "correct_answer_num": "1",
+      "correct_answer_letter": "A"
+    },
+    {
+      "number": 19,
+      "question": "A converter dolly is still under the second trailer when you unlock the pintle hook. What is likely to happen?",
+      "answer_a": "The trailer brakes will unlock.",
+      "answer_b": "The dolly tow bar may fly up.",
+      "answer_c": "Nothing will happen until the rig rolls forward.",
+      "correct_answer_num": "2",
+      "correct_answer_letter": "B"
+    },
+    {
+      "number": 20,
+      "question": "You should check trailer height before connecting a converter dolly to a second or third trailer. The trailer height is right when:",
+      "answer_a": "The trailer will be raised slightly when the converter dolly is backed under it.",
+      "answer_b": "The center of the kingpin will line up with the locking jaws.",
+      "answer_c": "The fifth wheel will be touching the trailer.",
+      "correct_answer_num": "1",
+      "correct_answer_letter": "A"
+    },
+    {
+      "number": 21,
+      "question": "The best way to keep brakes from getting too hot while going down long grades is to:",
+      "answer_a": "Use a higher gear so you will not need to brake.",
+      "answer_b": "Use only the trailer brakes.",
+      "answer_c": "Go slow and use only light, steady pressure on the brakes.",
+      "correct_answer_num": "3",
+      "correct_answer_letter": "C"
+    },
+    {
+      "number": 22,
+      "question": "You are driving a 100-feet truck with double trailers at 30 mph. The road is dry and visibility is good. You should keep at least ____ seconds of space ahead of you.",
+      "answer_a": "9",
+      "answer_b": "10",
+      "answer_c": "11",
+      "correct_answer_num": "2",
+      "correct_answer_letter": "B"
+    },
+    {
+      "number": 23,
+      "question": "When driving a truck with more than one trailer, which trailer should be first behind the truck?",
+      "answer_a": "The heaviest.",
+      "answer_b": "The lightest.",
+      "answer_c": "The shortest.",
+      "correct_answer_num": "1",
+      "correct_answer_letter": "A"
+    },
+    {
+      "number": 24,
+      "question": "You are driving at night and you must dim your headlights for traffic. Good speed management says you should:",
+      "answer_a": "Slow down.",
+      "answer_b": "Speed up.",
+      "answer_c": "Drop 5 mph until your eyes adjust.",
+      "correct_answer_num": "1",
+      "correct_answer_letter": "A"
+    },
+    {
+      "number": 25,
+      "question": "Empty truck:",
+      "answer_a": "Require shorter stopping distance than full ones.",
+      "answer_b": "May have poor traction due to bouncing and wheels lockup.",
+      "answer_c": "Are the easiest to stop since there is no shifting cargo.",
+      "correct_answer_num": "2",
+      "correct_answer_letter": "B"
+    },
+    {
+      "number": 26,
+      "question": "Which of these statements about the handling of doubles and triples is true?",
+      "answer_a": "The rear trailer of a 100-foot triple is less likely to turn over than a single semitrailer due to the crack-the-whip effect.",
+      "answer_b": "A sudden movement with the steering wheel can result in a tipping over rear trailer.",
+      "answer_c": "Rearward amplification is the only thing that prevents the crack-the-whip effect from turning over all trailers.",
+      "correct_answer_num": "2",
+      "correct_answer_letter": "B"
+    },
+    {
+      "number": 27,
+      "question": "You wish to turn right from one two-lane, two-way street to another. Your vehicle is so long that you must swing wide to make the turn. Which of these is the correct answer?",
+      "answer_a": "Swing wide when you start the turn.",
+      "answer_b": "Swing wide when you complete the turn.",
+      "answer_c": "Do not make the turn, drive to the next intersection.",
+      "correct_answer_num": "2",
+      "correct_answer_letter": "B"
+    },
+    {
+      "number": 28,
+      "question": "If you want to couple a second trailer to your combination vehicle, secure it by using:",
+      "answer_a": "The trailer's spring brakes.",
+      "answer_b": "Wheels chocks.",
+      "answer_c": "All of the above if available.",
+      "correct_answer_num": "3",
+      "correct_answer_letter": "C"
+    },
+    {
+      "number": 29,
+      "question": "You are driving a 100-feet truck with double trailers at 50 mph. The road is dry and visibility is good. You should keep at least ____ seconds of space ahead of you.",
+      "answer_a": "9",
+      "answer_b": "10",
+      "answer_c": "11",
+      "correct_answer_num": "3",
+      "correct_answer_letter": "C"
+    },
+    {
+      "number": 30,
+      "question": "Which of these statements about quick steering movements and doubles/triples is true?",
+      "answer_a": "Doubles/triples flip flop over from quick steering moves more easily than many vehicles.",
+      "answer_b": "You should apply the brakes at the same time as quick steering movements.",
+      "answer_c": "Countersteering is easier with doubles/triples than most other vehicles.",
+      "correct_answer_num": "1",
+      "correct_answer_letter": "A"
+    },
+    {
+      "number": 31,
+      "question": "Converter dollies:",
+      "answer_a": "Often do not have spring brakes.",
+      "answer_b": "Have little braking power because they are small.",
+      "answer_c": "Usually need a glad hand converter.",
+      "correct_answer_num": "1",
+      "correct_answer_letter": "A"
+    },
+    {
+      "number": 32,
+      "question": "You want to hook your combination to a second trailer that has no spring brakes. To do this without wheels chocks you should:",
+      "answer_a": "Supply air to the trailer air system with the tractor and then disconnect the emergency line.",
+      "answer_b": "Make sure that the trailer will roll freely when coupling.",
+      "answer_c": "Hook the trailer electric cord to a portable generator for braking power.",
+      "correct_answer_num": "1",
+      "correct_answer_letter": "A"
+    },
+    {
+      "number": 33,
+      "question": "Which of these statements about managing space to the sides is true?",
+      "answer_a": "You should keep your vehicle to the right side of your lane.",
+      "answer_b": "High winds are not a problem for doubles and triples.",
+      "answer_c": "You should avoid traveling next to others when possible.",
+      "correct_answer_num": "3",
+      "correct_answer_letter": "C"
+    },
+    {
+      "number": 34,
+      "question": "Some large trucks have curved (convex or spot) mirrors. These mirrors:",
+      "answer_a": "Are against the law in some states.",
+      "answer_b": "Make things seem smaller and further away than they really are.",
+      "answer_c": "Do not need to be checked often because they show a larger area.",
+      "correct_answer_num": "2",
+      "correct_answer_letter": "B"
+    },
+    {
+      "number": 35,
+      "question": "The crack-the-whip effect that troubles trucks with trailers is most likely to cause a tip over:",
+      "answer_a": "The rear trailer of the triple.",
+      "answer_b": "The rear trailer of the double.",
+      "answer_c": "A one axle trailer behind a two axle tractor.",
+      "correct_answer_num": "1",
+      "correct_answer_letter": "A"
+    },
+    {
+      "number": 36,
+      "question": "With the hand valve on, you should test the trailer brakes by opening the service line valve at the rear of the trailer. When you do this, you should hear:",
+      "answer_a": "Air escape from the open valve.",
+      "answer_b": "The service brakes slowly move to the fully applied position.",
+      "answer_c": "The emergency line valve open and release air.",
+      "correct_answer_num": "1",
+      "correct_answer_letter": "A"
+    },
+    {
+      "number": 37,
+      "question": "When driving a set of doubles, it is necessary to close the ____ shut-off valve in the last trailer.",
+      "answer_a": "front",
+      "answer_b": "mid-section",
+      "answer_c": "back",
+      "correct_answer_num": "3",
+      "correct_answer_letter": "C"
+    },
+    {
+      "number": 38,
+      "question": "Off-tracking or \"cheating\" causes of which of these to follow the wider path while making a turn?",
+      "answer_a": "Triple towing a 45 feet trailer.",
+      "answer_b": "Tractor with two 27 feet trailers.",
+      "answer_c": "53-feet bobtail.",
+      "correct_answer_num": "1",
+      "correct_answer_letter": "A"
+    },
+    {
+      "number": 39,
+      "question": "What is the primary purpose of a dolly in a double or triple trailer combination?",
+      "answer_a": "To provide additional braking power.",
+      "answer_b": "To support the weight of the second trailer.",
+      "answer_c": "To increase fuel efficiency.",
+      "correct_answer_num": "2",
+      "correct_answer_letter": "B"
+    },
+    {
+      "number": 40,
+      "question": "When coupling a second trailer to a tractor, what is a critical step to ensure a secure connection?",
+      "answer_a": "Check the air pressure in the tractor___s tires.",
+      "answer_b": "Adjust the trailer landing gear to its highest position.",
+      "answer_c": "Ensure the fifth wheel locking jaws are properly engaged around the kingpin.",
+      "correct_answer_num": "3",
+      "correct_answer_letter": "C"
+    },
+    {
+      "number": 41,
+      "question": "How can you determine if a trailer is properly coupled to a dolly?",
+      "answer_a": "The fifth wheel locking jaws should be fully engaged and the kingpin should not move.",
+      "answer_b": "The dolly___s landing gear should be fully retracted.",
+      "answer_c": "The kingpin should be visible above the dolly___s fifth wheel.",
+      "correct_answer_num": "1",
+      "correct_answer_letter": "A"
+    },
+    {
+      "number": 42,
+      "question": "Compared to tractor-semi-trailers, double and triple trailers are ___ likely to turn over.",
+      "answer_a": "less",
+      "answer_b": "equally",
+      "answer_c": "more",
+      "correct_answer_num": "3",
+      "correct_answer_letter": "C"
+    },
+    {
+      "number": 43,
+      "question": "Empty trucks:",
+      "answer_a": "Require shorter stopping distances than full ones.",
+      "answer_b": "Are the easiest to stop since there is no shifting cargo.",
+      "answer_c": "May have poor traction due to bouncing and wheel lockup.",
+      "correct_answer_num": "3",
+      "correct_answer_letter": "C"
+    },
+    {
+      "number": 44,
+      "question": "To uncouple the rear trailer in a set of doubles, the shut-off valve at the rear of the front trailer should be ____.",
+      "answer_a": "Completely open",
+      "answer_b": "Slightly open",
+      "answer_c": "Closed",
+      "correct_answer_num": "3",
+      "correct_answer_letter": "C"
+    }
+  ]
+}

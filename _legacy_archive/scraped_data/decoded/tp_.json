@@ -1,0 +1,591 @@
+{
+  "test_name": "Transporting Passengers",
+  "total_questions": 65,
+  "questions": [
+    {
+      "number": 1,
+      "question": "Which of the following lists the three types of emergency equipment that you must have on your bus?",
+      "answer_a": "Reflectors, fire extinguisher, tire repair kit.",
+      "answer_b": "Fire extinguisher, spare electrical fuses unless equipped with circuit breakers, reflectors.",
+      "answer_c": "First aid kit, spare electrical fuses unless equipped with circuit breakers, fire extinguisher.",
+      "correct_answer_num": "2",
+      "correct_answer_letter": "B"
+    },
+    {
+      "number": 2,
+      "question": "If you have riders abroad, you should never feed your bus:",
+      "answer_a": "Without a fire bottle beside you.",
+      "answer_b": "In a closed building.",
+      "answer_c": "Without attaching the ground cable.",
+      "correct_answer_num": "2",
+      "correct_answer_letter": "B"
+    },
+    {
+      "number": 3,
+      "question": "When should you check your mirrors:",
+      "answer_a": "right after starting a lane change.",
+      "answer_b": "as you are preparing to stop.",
+      "answer_c": "regularly as part of your scan for potential hazards.",
+      "correct_answer_num": "3",
+      "correct_answer_letter": "C"
+    },
+    {
+      "number": 4,
+      "question": "Visibility is affected by the time of the day (dawn or dusk) and by poor weather. If you are having trouble to see other vehicles, you must assume they are having trouble to see you. What you should do in such a situation?",
+      "answer_a": "Use low beam.",
+      "answer_b": "Use high beam.",
+      "answer_c": "Use horn.",
+      "correct_answer_num": "1",
+      "correct_answer_letter": "A"
+    },
+    {
+      "number": 5,
+      "question": "You should remind riders to take their belongings with them if they get off the bus. It is best to tell them:",
+      "answer_a": "after coming to a complete stop",
+      "answer_b": "before coming to a complete stop.",
+      "answer_c": "in the middle of the trip.",
+      "correct_answer_num": "2",
+      "correct_answer_letter": "B"
+    },
+    {
+      "number": 6,
+      "question": "When driving a bus, you should look ____ seconds ahead.",
+      "answer_a": "7 - 10",
+      "answer_b": "3 - 6",
+      "answer_c": "12 - 15",
+      "correct_answer_num": "3",
+      "correct_answer_letter": "C"
+    },
+    {
+      "number": 7,
+      "question": "It is most dangerous to back up:",
+      "answer_a": "to the left.",
+      "answer_b": "to the right.",
+      "answer_c": "straight back.",
+      "correct_answer_num": "2",
+      "correct_answer_letter": "B"
+    },
+    {
+      "number": 8,
+      "question": "Buses may have recapped or re-grooved tires:",
+      "answer_a": "Anywhere except the front wheels.",
+      "answer_b": "On any or all the wheels.",
+      "answer_c": "Only on the outside duals.",
+      "correct_answer_num": "1",
+      "correct_answer_letter": "A"
+    },
+    {
+      "number": 9,
+      "question": "You should always slow down and check for other vehicles at:",
+      "answer_a": "railroad crossings marked as 'exempt'.",
+      "answer_b": "unattended drawbridges.",
+      "answer_c": "railroad trucks.",
+      "correct_answer_num": "1",
+      "correct_answer_letter": "A"
+    },
+    {
+      "number": 10,
+      "question": "Which of the following type of cargo can never be carried on a bus?",
+      "answer_a": "Small arms ammunition labeled ORM-D.",
+      "answer_b": "Irritating materials or tear gas.",
+      "answer_c": "Labeled radioactive materials.",
+      "correct_answer_num": "2",
+      "correct_answer_letter": "B"
+    },
+    {
+      "number": 11,
+      "question": "It is best to wear your seat belt:",
+      "answer_a": "Only when you will be driving over 35 mph.",
+      "answer_b": "Only on sand, gravel, or ice covered roads.",
+      "answer_c": "At all times for safety.",
+      "correct_answer_num": "3",
+      "correct_answer_letter": "C"
+    },
+    {
+      "number": 12,
+      "question": "Buses are allowed to carry less than 100 pounds of ______ in the passenger area.",
+      "answer_a": "small arms ammunition (ORM-D).",
+      "answer_b": "labeled radioactive materials.",
+      "answer_c": "liquid class 6 poisons.",
+      "correct_answer_num": "1",
+      "correct_answer_letter": "A"
+    },
+    {
+      "number": 13,
+      "question": "A standee line on a bus:",
+      "answer_a": "indicates where you should stand when you are talking to the passengers.",
+      "answer_b": "is required when carrying less than 15 riders.",
+      "answer_c": "is the line that all riders must stay behind while the bus is moving.",
+      "correct_answer_num": "3",
+      "correct_answer_letter": "C"
+    },
+    {
+      "number": 14,
+      "question": "When you are driving too fast on a banked curve, your bus will:",
+      "answer_a": "feel a little heavier.",
+      "answer_b": "lean toward the inside.",
+      "answer_c": "lean toward the outside.",
+      "correct_answer_num": "3",
+      "correct_answer_letter": "C"
+    },
+    {
+      "number": 15,
+      "question": "You are driving on a slippery road during the day. How much space does the Driver's Manual say you should keep ahead of you?",
+      "answer_a": "Add one second to the space needed in good road conditions.",
+      "answer_b": "Allow one car length for every 10 mph.",
+      "answer_c": "Allow much more space than needed for ideal driving conditions.",
+      "correct_answer_num": "3",
+      "correct_answer_letter": "C"
+    },
+    {
+      "number": 16,
+      "question": "The maximum distance you should stop away from a railroad crossing is:",
+      "answer_a": "20 feet.",
+      "answer_b": "50 feet.",
+      "answer_c": "70 feet.",
+      "correct_answer_num": "2",
+      "correct_answer_letter": "B"
+    },
+    {
+      "number": 17,
+      "question": "You may sometimes haul small-arms ammunition or emergency hospital supplies on a bus.The total weight of all such hazardous materials must not be more than _____ pounds.",
+      "answer_a": "100",
+      "answer_b": "300",
+      "answer_c": "500",
+      "correct_answer_num": "3",
+      "correct_answer_letter": "C"
+    },
+    {
+      "number": 18,
+      "question": "Which of these statements about managing space to the sides of your bus is true?",
+      "answer_a": "You should keep your bus to the right side of your lane.",
+      "answer_b": "You should keep your bus to the left side of your lane.",
+      "answer_c": "You should avoid traveling next to others when possible.",
+      "correct_answer_num": "3",
+      "correct_answer_letter": "C"
+    },
+    {
+      "number": 19,
+      "question": "A bus may carry baggage and freight only if it is:",
+      "answer_a": "Stored in a separate baggage or freight compartment.",
+      "answer_b": "Own by riding passenger.",
+      "answer_c": "Secured and of the way of any exit.",
+      "correct_answer_num": "3",
+      "correct_answer_letter": "C"
+    },
+    {
+      "number": 20,
+      "question": "How many folding aisle seats are allowed in a bus that is not carrying farm workers?",
+      "answer_a": "0.",
+      "answer_b": "4.",
+      "answer_c": "6.",
+      "correct_answer_num": "1",
+      "correct_answer_letter": "A"
+    },
+    {
+      "number": 21,
+      "question": "When you discharge an unruly rider, you should choose a place that is:",
+      "answer_a": "near a police station.",
+      "answer_b": "isolated, so he won't bother others.",
+      "answer_c": "as safe as possible.",
+      "correct_answer_num": "3",
+      "correct_answer_letter": "C"
+    },
+    {
+      "number": 22,
+      "question": "Shifting gears in a bus is not permitted when:",
+      "answer_a": "Driving down a hill.",
+      "answer_b": "Crossing railroad tracks.",
+      "answer_c": "Crossing a bridge.",
+      "correct_answer_num": "2",
+      "correct_answer_letter": "B"
+    },
+    {
+      "number": 23,
+      "question": "If a bus leans on a curve, you:",
+      "answer_a": "Should increase your speed slightly.",
+      "answer_b": "Are driving too fast.",
+      "answer_c": "Should quickly press hard on the brake.",
+      "correct_answer_num": "2",
+      "correct_answer_letter": "B"
+    },
+    {
+      "number": 24,
+      "question": "When braking, a bus will have the most traction when:",
+      "answer_a": "The wheels are rolling, just short of locking.",
+      "answer_b": "The wheels are locked.",
+      "answer_c": "The emergency brake is applied.",
+      "correct_answer_num": "1",
+      "correct_answer_letter": "A"
+    },
+    {
+      "number": 25,
+      "question": "The posted speed for turns:",
+      "answer_a": "is the safe speed for a bus.",
+      "answer_b": "may be unsafe for a bus.",
+      "answer_c": "may be too slow for bus.",
+      "correct_answer_num": "2",
+      "correct_answer_letter": "B"
+    },
+    {
+      "number": 26,
+      "question": "Many buses have curved (convex or spot) mirrors. These mirrors:",
+      "answer_a": "are against the law in some states.",
+      "answer_b": "make things seem smaller and farther away than they really are.",
+      "answer_c": "do not need to be checked often because they show a larger area.",
+      "correct_answer_num": "2",
+      "correct_answer_letter": "B"
+    },
+    {
+      "number": 27,
+      "question": "Which of these statements about hazards is true?",
+      "answer_a": "A car with out-of-state license plates is a hazard because that state may not have inspection laws.",
+      "answer_b": "Movement inside a parked car could mean that a person is about to step out of it.",
+      "answer_c": "If you can see any part of another vehicle, assume the driver sees you.",
+      "correct_answer_num": "2",
+      "correct_answer_letter": "B"
+    },
+    {
+      "number": 28,
+      "question": "Carry-on baggage:",
+      "answer_a": "should always be inspected by the driver as it is carried onto the bus.",
+      "answer_b": "can never be left in a doorway or an aisle.",
+      "answer_c": "always needs to be stored in the overhead compartments or under the seats.",
+      "correct_answer_num": "2",
+      "correct_answer_letter": "B"
+    },
+    {
+      "number": 29,
+      "question": "Buses may carry 500 pounds total of allowed hazardous materials, and no more than ____ pounds of any one class.",
+      "answer_a": "100",
+      "answer_b": "250",
+      "answer_c": "500",
+      "correct_answer_num": "1",
+      "correct_answer_letter": "A"
+    },
+    {
+      "number": 30,
+      "question": "Your bus is disabled. The bus, with riders aboard, may be towed or pushed to a safe spot to discharge the passengers only:",
+      "answer_a": "if the distance is less than 1 mile.",
+      "answer_b": "by another bus with its 4-way flashers on.",
+      "answer_c": "if getting off the bus sooner would be unsafe.",
+      "correct_answer_num": "3",
+      "correct_answer_letter": "C"
+    },
+    {
+      "number": 31,
+      "question": "Out of all spaces around your bus the most important one is:",
+      "answer_a": "On the side.",
+      "answer_b": "To the rear.",
+      "answer_c": "To the front.",
+      "correct_answer_num": "3",
+      "correct_answer_letter": "C"
+    },
+    {
+      "number": 32,
+      "question": "You are driving at night and you must dim your headlights from high to low. How should you adjust your speed?",
+      "answer_a": "Slow down.",
+      "answer_b": "Drop 5 mph until your eyes adjust.",
+      "answer_c": "Nothing; how well you can see should not affect speed.",
+      "correct_answer_num": "1",
+      "correct_answer_letter": "A"
+    },
+    {
+      "number": 33,
+      "question": "When you inspect your bus, make sure that:",
+      "answer_a": "closed access panels are open.",
+      "answer_b": "rider signaling devices are working.",
+      "answer_c": "emergency exit handles have been removed.",
+      "correct_answer_num": "2",
+      "correct_answer_letter": "B"
+    },
+    {
+      "number": 34,
+      "question": "Riders should be reminded to take belongings with them:",
+      "answer_a": "when you are only several miles from your destination.",
+      "answer_b": "before bringing the bus to a complete stop.",
+      "answer_c": "when the bus comes to a complete stop.",
+      "correct_answer_num": "2",
+      "correct_answer_letter": "B"
+    },
+    {
+      "number": 35,
+      "question": "While driving a bus you should:",
+      "answer_a": "Scan interior of your bus as well as the road ahead, to the side and to the rear.",
+      "answer_b": "Focus your attention immediately to the side of your bus.",
+      "answer_c": "Scan the road 5 to 7 seconds ahead.",
+      "correct_answer_num": "1",
+      "correct_answer_letter": "A"
+    },
+    {
+      "number": 36,
+      "question": "You work for different state area. You must complete the after-trip inspection report that specifies:",
+      "answer_a": "any problem that would affect safety or result in breakdown.",
+      "answer_b": "fuel usage, distance travel, mileage for this trip.",
+      "answer_c": "any problem that occur with riders.",
+      "correct_answer_num": "1",
+      "correct_answer_letter": "A"
+    },
+    {
+      "number": 37,
+      "question": "Space management means to leave a cushion of air around the vehicle at all times. You need space all around your vehicle:",
+      "answer_a": "In front, to the sides and on top.",
+      "answer_b": "In front, to the sides and to the rear.",
+      "answer_c": "In front, to the sides and underneath.",
+      "correct_answer_num": "2",
+      "correct_answer_letter": "B"
+    },
+    {
+      "number": 38,
+      "question": "You should not let riders stand:",
+      "answer_a": "in front of the standee line.",
+      "answer_b": "between the wheel wells.",
+      "answer_c": "within two feet of an emergency exit.",
+      "correct_answer_num": "1",
+      "correct_answer_letter": "A"
+    },
+    {
+      "number": 39,
+      "question": "To stop for the railroad tracks, you should stop ________ feet before the nearest track.",
+      "answer_a": "5, 20",
+      "answer_b": "10, 35",
+      "answer_c": "15, 50",
+      "correct_answer_num": "3",
+      "correct_answer_letter": "C"
+    },
+    {
+      "number": 40,
+      "question": "You are driving a 40-foot bus at 50 mph. The road is dry and visibility is good. You should keep at least ____ seconds of space in front of your bus to be safe.",
+      "answer_a": "5",
+      "answer_b": "6",
+      "answer_c": "8",
+      "correct_answer_num": "1",
+      "correct_answer_letter": "A"
+    },
+    {
+      "number": 41,
+      "question": "Which of these statements about seeing ahead is true?",
+      "answer_a": "At highway speed you should look not more that 1/8-mile ahead.",
+      "answer_b": "Many drivers do not look far enough ahead.",
+      "answer_c": "Good drivers keep their attention on one place for 12 to 15 seconds at a time.",
+      "correct_answer_num": "2",
+      "correct_answer_letter": "B"
+    },
+    {
+      "number": 42,
+      "question": "You are driving a 40-foot bus at 30 mph. The road is dry and visibility is good. You should keep a safety space in front of your bus that is at least ____ seconds.",
+      "answer_a": "3",
+      "answer_b": "4",
+      "answer_c": "6",
+      "correct_answer_num": "2",
+      "correct_answer_letter": "B"
+    },
+    {
+      "number": 43,
+      "question": "Which of the following type of cargo can be carried on a bus?",
+      "answer_a": "Small arm ammunition labeled ORM-D.",
+      "answer_b": "Labeled radioactive materials.",
+      "answer_c": "Explosive class 6.",
+      "correct_answer_num": "1",
+      "correct_answer_letter": "A"
+    },
+    {
+      "number": 44,
+      "question": "Which of these statements about seeing ahead is true?",
+      "answer_a": "Good drivers shift their attention back and forth, near and far.",
+      "answer_b": "At highway speeds, you should look 3 - 5 seconds ahead of you.",
+      "answer_c": "Good driver keep their attention on one place for 12 - 15 seconds at a time.",
+      "correct_answer_num": "1",
+      "correct_answer_letter": "A"
+    },
+    {
+      "number": 45,
+      "question": "A hazard is defined as:",
+      "answer_a": "another driver.",
+      "answer_b": "any condition which may cause your trip to be unsafe.",
+      "answer_c": "a condition of the roadway or weather.",
+      "correct_answer_num": "2",
+      "correct_answer_letter": "B"
+    },
+    {
+      "number": 46,
+      "question": "Charter bus driver should NOT allow riders on the bus until:",
+      "answer_a": "all baggage has been loaded.",
+      "answer_b": "departure time.",
+      "answer_c": "all scheduled passengers have arrived at the station.",
+      "correct_answer_num": "2",
+      "correct_answer_letter": "B"
+    },
+    {
+      "number": 47,
+      "question": "On an urban mass transit bus, the interlock applies the:",
+      "answer_a": "parking brake.",
+      "answer_b": "service brakes.",
+      "answer_c": "emergency brakes.",
+      "correct_answer_num": "2",
+      "correct_answer_letter": "B"
+    },
+    {
+      "number": 48,
+      "question": "What are three factors to consider when calculating braking distance?",
+      "answer_a": "Driver reaction distance, vehicle braking distance, total stopping distance.",
+      "answer_b": "Driver reaction distance, vehicle reaction distance, total stopping distance.",
+      "answer_c": "Driver reaction distance, vehicle braking distance, vehicle reaction distance.",
+      "correct_answer_num": "1",
+      "correct_answer_letter": "A"
+    },
+    {
+      "number": 49,
+      "question": "Which of these will result in the best control on curves?",
+      "answer_a": "Slow to a safe speed before entering curves, then accelerate slightly through them.",
+      "answer_b": "Slow to a safe speed before entering curves, then coast through them.",
+      "answer_c": "Maintain constant speed through curves, keeping the bus leaning slightly.",
+      "correct_answer_num": "1",
+      "correct_answer_letter": "A"
+    },
+    {
+      "number": 50,
+      "question": "When waiting to pull out into traffic, you should:",
+      "answer_a": "drive on the shoulder until you reach the speed of traffic.",
+      "answer_b": "pull out slowly.",
+      "answer_c": "always wait for the proper gap.",
+      "correct_answer_num": "3",
+      "correct_answer_letter": "C"
+    },
+    {
+      "number": 51,
+      "question": "While driving a bus, a bus driver:",
+      "answer_a": "can only talk with riders if cruising on a highway.",
+      "answer_b": "should never talk with riders.",
+      "answer_c": "should only allow riders to talk to you if they can stay in their seat.",
+      "correct_answer_num": "2",
+      "correct_answer_letter": "B"
+    },
+    {
+      "number": 52,
+      "question": "Which of these most affects the amount of traction your bus has?",
+      "answer_a": "The size of the tires.",
+      "answer_b": "The drive wheels.",
+      "answer_c": "The type and condition of the road surface.",
+      "correct_answer_num": "3",
+      "correct_answer_letter": "C"
+    },
+    {
+      "number": 53,
+      "question": "If your bus has an emergency exit door, it must:",
+      "answer_a": "be closed when operating the bus.",
+      "answer_b": "sound an alarm when opened.",
+      "answer_c": "always have a red door light on.",
+      "correct_answer_num": "1",
+      "correct_answer_letter": "A"
+    },
+    {
+      "number": 54,
+      "question": "You are driving a 30-foot bus on a highway. The road is dry and visibility is good. The distance between you and the vehicle ahead of you should not be less, than ___ seconds:",
+      "answer_a": "3",
+      "answer_b": "4",
+      "answer_c": "5",
+      "correct_answer_num": "2",
+      "correct_answer_letter": "B"
+    },
+    {
+      "number": 55,
+      "question": "If your bus is NOT equipped with circuit breakers, you must always have spare:",
+      "answer_a": "electrical fuses.",
+      "answer_b": "fire extinguisher.",
+      "answer_c": "emergency equipment.",
+      "correct_answer_num": "1",
+      "correct_answer_letter": "A"
+    },
+    {
+      "number": 56,
+      "question": "If a rider wants to bring a car battery or a can of gasoline aboard your bus, you should:",
+      "answer_a": "not allow rider to do it.",
+      "answer_b": "tell the rider to sit in the rear of the bus.",
+      "answer_c": "put the battery or gasoline in the cargo compartment.",
+      "correct_answer_num": "1",
+      "correct_answer_letter": "A"
+    },
+    {
+      "number": 57,
+      "question": "You must sign the inspection report made by the previous driver only when:",
+      "answer_a": "Some of the repair has not been made.",
+      "answer_b": "The driver fulfilled out the report is present.",
+      "answer_c": "Defects reported have been certified as repaired or not needing repair.",
+      "correct_answer_num": "3",
+      "correct_answer_letter": "C"
+    },
+    {
+      "number": 58,
+      "question": "Which of these statements about speed management and braking is true?",
+      "answer_a": "Stopping time increases one second for each 10 mph over 20 mph.",
+      "answer_b": "You need about four times as much stopping distance at 40 mph as at 20 mph.",
+      "answer_c": "The total stopping distance of the bus is the distance it takes to stop once the brakes are put on.",
+      "correct_answer_num": "2",
+      "correct_answer_letter": "B"
+    },
+    {
+      "number": 59,
+      "question": "Normally, how many seats that are not securely fastened to the bus are allowed?",
+      "answer_a": "0.",
+      "answer_b": "2.",
+      "answer_c": "4.",
+      "correct_answer_num": "1",
+      "correct_answer_letter": "A"
+    },
+    {
+      "number": 60,
+      "question": "When you arrive at the bus stop, you should announce the:",
+      "answer_a": "Location, reason for stopping, next departure time, and the bus number.",
+      "answer_b": "Reason for stopping, next departure time, estimated time of arrival (ETA) at next destination, and the length of time until passengers may board the bus.",
+      "answer_c": "Location, reason for stopping, ETA for next destination, and the bus number.",
+      "correct_answer_num": "1",
+      "correct_answer_letter": "A"
+    },
+    {
+      "number": 61,
+      "question": "While driving a bus how far ahead you should look?",
+      "answer_a": "3-6 seconds",
+      "answer_b": "7-10 seconds",
+      "answer_c": "12-15 seconds",
+      "correct_answer_num": "3",
+      "correct_answer_letter": "C"
+    },
+    {
+      "number": 62,
+      "question": "If you work for an interstate carrier, you must complete and after-trip inspection report that specifies, for each bus:",
+      "answer_a": "any problems that occurred with riders.",
+      "answer_b": "any defects that would affect safety or result in a breakdown.",
+      "answer_c": "fuel used, distance traveled, and mileage for that trip.",
+      "correct_answer_num": "2",
+      "correct_answer_letter": "B"
+    },
+    {
+      "number": 63,
+      "question": "When driving a bus across the railroad tracks you:",
+      "answer_a": "Do not have to stop but must slow down on tracks where a crossing gate on a upright position.",
+      "answer_b": "May sometime stop within 75 feet of the tracks.",
+      "answer_c": "You should never change gear on a bus with a manual transmission.",
+      "correct_answer_num": "3",
+      "correct_answer_letter": "C"
+    },
+    {
+      "number": 64,
+      "question": "In rainy weather the roads are most slippery when:",
+      "answer_a": "It's been raining for hours.",
+      "answer_b": "When rain begins to fall after a period of dry weather.",
+      "answer_c": "Immediately after the rain stops.",
+      "correct_answer_num": "2",
+      "correct_answer_letter": "B"
+    },
+    {
+      "number": 65,
+      "question": "If there is no traffic light or attendant, stop for a draw bridge about ____ feet from the draw.",
+      "answer_a": "25",
+      "answer_b": "50",
+      "answer_c": "100",
+      "correct_answer_num": "2",
+      "correct_answer_letter": "B"
+    }
+  ]
+}
