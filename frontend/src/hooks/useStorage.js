@@ -3,6 +3,7 @@ import { useState, useEffect, useCallback } from 'react'
 const STORAGE_KEYS = {
   progress: 'cdl_progress',
   bookmarks: 'cdl_bookmarks',
+  roadmap: 'cdl_roadmap',
 }
 
 function makeKey(category, number) {
@@ -71,4 +72,52 @@ export function useBookmarks() {
   const getBookmarks = useCallback(() => bookmarks, [bookmarks])
 
   return { bookmarks, toggleBookmark, isBookmarked, getBookmarks }
+}
+
+export function useRoadmap() {
+  const [roadmap, setRoadmapState] = useState(() => {
+    try {
+      return JSON.parse(localStorage.getItem(STORAGE_KEYS.roadmap) || '{}')
+    } catch {
+      return {}
+    }
+  })
+
+  useEffect(() => {
+    localStorage.setItem(STORAGE_KEYS.roadmap, JSON.stringify(roadmap))
+  }, [roadmap])
+
+  const selectPlan = useCallback((planId) => {
+    setRoadmapState((prev) => ({
+      ...prev,
+      activePlan: planId,
+      startDate: prev.activePlan === planId ? prev.startDate : new Date().toISOString().split('T')[0],
+      completedDays: prev.activePlan === planId ? (prev.completedDays || {}) : {},
+    }))
+  }, [])
+
+  const toggleDayComplete = useCallback((dayNum) => {
+    setRoadmapState((prev) => {
+      const completed = { ...(prev.completedDays || {}) }
+      if (completed[dayNum]) {
+        delete completed[dayNum]
+      } else {
+        completed[dayNum] = new Date().toISOString()
+      }
+      return { ...prev, completedDays: completed }
+    })
+  }, [])
+
+  const isDayCompleted = useCallback(
+    (dayNum) => !!(roadmap.completedDays && roadmap.completedDays[dayNum]),
+    [roadmap]
+  )
+
+  const resetPlan = useCallback(() => {
+    setRoadmapState({})
+  }, [])
+
+  const getRoadmap = useCallback(() => roadmap, [roadmap])
+
+  return { roadmap, selectPlan, toggleDayComplete, isDayCompleted, resetPlan, getRoadmap }
 }

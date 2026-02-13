@@ -1,15 +1,32 @@
 {
-  "name": "cdl-study-pro",
+  "name": "cdl-master-pro",
   "version": "1.0.0",
-  "description": "CDL Practice Test - Fullstack App",
+  "description": "CDL Master Pro — Complete Commercial Driver's License study platform with 766 questions, interactive course, quizzes, flashcards, study roadmap, and bilingual support (English/Arabic)",
   "private": true,
   "scripts": {
-    "backend": "cd backend && npm run dev",
-    "frontend": "cd frontend && npm run dev",
-    "dev": "npm run backend & npm run frontend",
-    "start": "concurrently \"npm run backend\" \"npm run frontend\"",
-    "install:all": "cd backend && npm install && cd ../frontend && npm install"
+    "dev": "concurrently -n SERVER,CLIENT -c blue,green \"npm run dev:server\" \"npm run dev:client\"",
+    "dev:server": "cd backend && npm run dev",
+    "dev:client": "cd frontend && npm run dev",
+    "start": "concurrently \"npm run start:server\" \"npm run start:client\"",
+    "start:server": "cd backend && npm start",
+    "start:client": "cd frontend && npm run preview",
+    "build": "cd frontend && npm run build",
+    "install:all": "cd backend && npm install && cd ../frontend && npm install",
+    "setup": "npm install && npm run install:all"
   },
+  "keywords": [
+    "cdl",
+    "commercial-drivers-license",
+    "study-app",
+    "quiz",
+    "flashcards",
+    "react",
+    "express",
+    "bilingual",
+    "arabic",
+    "english"
+  ],
+  "license": "MIT",
   "devDependencies": {
     "concurrently": "^9.0.0"
   }

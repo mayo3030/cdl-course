@@ -1,102 +1,150 @@
-# CDL Study Pro — Premium Webapp
+# 🚛 CDL Master Pro
 
-A fullstack CDL (Commercial Driver's License) practice test application with **766 questions** in **English & Arabic**, detailed Arabic explanations, and advanced study features.
+**The ultimate Commercial Driver's License study platform — 766 questions, interactive course, quizzes, flashcards, and full bilingual support (English / Arabic).**
+
+![React](https://img.shields.io/badge/React-19-61DAFB?logo=react&logoColor=white)
+![Express](https://img.shields.io/badge/Express-5-000000?logo=express&logoColor=white)
+![Vite](https://img.shields.io/badge/Vite-7-646CFF?logo=vite&logoColor=white)
+![Node](https://img.shields.io/badge/Node.js-18+-339933?logo=node.js&logoColor=white)
+![License](https://img.shields.io/badge/License-MIT-blue)
+
+---
 
 ## Features
 
-### Study Modes
-- **Browse** — Search, filter, and study all questions with instant answers & explanations
-- **Quiz** — Random, In Order, Exam (50Q timed), Wrong Answers review, Bookmarked review
-- **Flashcards** — Flip to reveal answers and Arabic explanations
-- **Progress** — Track accuracy, questions answered, and performance by category
+| Feature | Description |
+|---------|-------------|
+| **📚 Interactive Course** | Complete CDL manual — 8 chapters, bilingual content (EN/AR), SVG illustrations |
+| **📖 Question Bank** | 766 real CDL questions across 8 categories with smart search, filters, bookmarks |
+| **🎯 Practice Quiz** | 5 quiz modes — Random, In-Order, Exam (timed), Wrong-Only, Bookmarked |
+| **🃏 Flashcards** | 3D flip cards with bilingual explanations for active recall study |
+| **🗺️ Study Roadmap** | 3 guided study plans (7/14/30 day) with daily tasks, memory techniques, milestones |
+| **📊 Analytics** | Real-time progress tracking by category with accuracy and coverage metrics |
+| **🌍 Bilingual** | Full English + Arabic support with RTL layout |
+| **🧠 Smart Explanations** | Explains WHY answers are correct/wrong — not just restating them |
 
-### Bilingual Support
-- Full **English** and **Arabic** interface
-- **Arabic explanations** (شرح بالعربية) for every question
-- RTL layout for Arabic
+## CDL Categories Covered
 
-### Premium Features
-- **Bookmarks** — Save questions for later review
-- **Wrong Answers** — Focus practice on mistakes
-- **Timed Exam** — 60 min, 50 questions, 80% to pass
-- **Progress Tracking** — Persisted in localStorage
-- **Category Filter** — 8 CDL test categories
+| Category | Questions |
+|----------|-----------|
+| 📋 General Knowledge | 305 |
+| 💨 Air Brakes | 100 |
+| 🚛 Combination Vehicles | 78 |
+| 👥 Transporting Passengers | 58 |
+| ☢️ Hazardous Materials | 78 |
+| 🛢️ Tank Vehicles | 43 |
+| 🔗 Doubles & Triples | 48 |
+| 🚌 School Bus | 56 |
+
+---
+
+## Tech Stack
+
+```
+Frontend:  React 19  •  Vite 7  •  CSS Custom Properties  •  Glass-morphism Design
+Backend:   Node.js   •  Express 5  •  REST API
+Data:      766 CDL questions (JSON)  •  Bilingual content  •  SVG illustrations
+Storage:   localStorage (progress, bookmarks, roadmap — no accounts needed)
+```
+
+---
 
 ## Quick Start
 
-```bash
-# Install all
-npm run install:all
+### Prerequisites
 
-# Run fullstack (backend + frontend)
-npm start
+- **Node.js** 18+ ([download](https://nodejs.org/))
+- **npm** (comes with Node.js)
+
+### Installation
+
+```bash
+# 1. Clone the repository
+git clone https://github.com/YOUR_USERNAME/cdl-master-pro.git
+cd cdl-master-pro
+
+# 2. Install all dependencies (root + backend + frontend)
+npm run setup
+
+# 3. Start both servers (backend + frontend)
+npm run dev
 ```
 
-- **Frontend:** http://localhost:5173
-- **Backend API:** http://localhost:3001
+The app will be available at:
+- **Frontend:** http://localhost:3000
+- **Backend API:** http://localhost:8000
+
+### Alternative (Manual Start)
+
+```bash
+# Terminal 1 — Backend
+cd backend
+npm install
+npm run dev
+
+# Terminal 2 — Frontend
+cd frontend
+npm install
+npm run dev
+```
+
+---
 
 ## Project Structure
 
 ```
-CDL/
-├── backend/           # Node.js Express API
-│   ├── server.js
-│   └── data/questions.json   # 766 questions + Arabic explanations
-├── frontend/          # React + Vite
+cdl-master-pro/
+│
+├── backend/                      # Express.js API Server (Port 8000)
+│   ├── server.js                 # REST API — questions, categories, health
+│   ├── package.json              # Backend dependencies (express, cors)
+│   └── data/
+│       └── questions.json        # 766 CDL questions database
+│
+├── frontend/                     # React SPA — Vite (Port 3000)
+│   ├── index.html                # Entry HTML with meta tags
+│   ├── vite.config.js            # Vite config + API proxy to :8000
+│   ├── package.json              # Frontend dependencies (react, vite)
+│   ├── public/
+│   │   └── favicon.svg           # App icon
 │   └── src/
-│       ├── App.jsx
-│       ├── hooks/useStorage.js   # Progress & bookmarks
-│       └── translations.js
-├── scripts/
-│   └── add-arabic-explanations.js
-└── package.json
+│       ├── main.jsx              # React entry point
+│       ├── App.jsx               # Main app — all pages, course data, smart explanations
+│       ├── App.css               # Premium glass-morphism design system (1400+ lines)
+│       ├── index.css             # Global reset
+│       ├── api.js                # API client (fetch wrapper)
+│       ├── translations.js       # EN/AR translations, study plans, methodology
+│       └── hooks/
+│           └── useStorage.js     # localStorage hooks (progress, bookmarks, roadmap)
+│
+├── package.json                  # Root — monorepo scripts (dev, build, setup)
+├── .gitignore
+└── README.md
 ```
 
 ## API Endpoints
 
-| Endpoint | Description |
-|----------|-------------|
-| GET `/api/questions` | All questions with Arabic explanations |
-| GET `/api/categories` | List of categories |
-| GET `/api/health` | Health check |
+| Method | Endpoint | Description |
+|--------|----------|-------------|
+| `GET` | `/api/questions` | All 766 questions with categories |
+| `GET` | `/api/categories` | List of 8 CDL categories |
+| `GET` | `/api/questions/:category` | Questions for a specific category |
+| `GET` | `/api/health` | Server health check |
 
-## Categories
+---
 
-- General Knowledge (305)
-- Air Brakes (65)
-- Combination Vehicles (76)
-- Transporting Passengers (65)
-- Hazardous Materials (72)
-- Tank Vehicles (43)
-- Double Triple (44)
-- School Bus (96)
+## NPM Scripts
 
-## Push to GitHub
+| Command | Description |
+|---------|-------------|
+| `npm run setup` | Install all dependencies (root + backend + frontend) |
+| `npm run dev` | Start both backend + frontend in dev mode |
+| `npm run dev:server` | Start only the backend API server |
+| `npm run dev:client` | Start only the frontend dev server |
+| `npm run build` | Build the frontend for production |
 
-```bash
-# Initialize git (if not already)
-git init
+---
 
-# Add all files
-git add .
+## License
 
-# Commit
-git commit -m "Initial commit: CDL Study Pro fullstack app"
-
-# Create repo on GitHub, then:
-git remote add origin https://github.com/YOUR_USERNAME/cdl-study-pro.git
-git branch -M main
-git push -u origin main
-```
-
-## Roadmap for Premium Product
-
-To maximize value, consider:
-
-1. **Professional Arabic translations** — Hire native translator for questions/answers
-2. **User accounts** — Sync progress across devices
-3. **Payment/Subscription** — Stripe or similar
-4. **Mobile app** — React Native or PWA
-5. **AI explanations** — Generate personalized explanations
-6. **Video content** — Topic explainers
-7. **Pass guarantee** — Marketing angle
+MIT
